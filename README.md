@@ -14,7 +14,7 @@
 
 <a name="free"></a>
 
-## 免费 Skills · 18 项
+## 免费 Skills · 19 项
 
 [总入口](#entry) · [研究准备](#prepare) · [数据与统计](#analysis) · [科研绘图](#figures) · [论文与发表](#papers) · [其他独立项目](#independent)
 
@@ -22,12 +22,13 @@
 
 | 总入口 | 功能与输出 |
 | :--- | :--- |
-| [**Ye1 临床文章助手**](https://github.com/Nzjye1/ye1-clinical-article-assistant)<br>[![ye1-clinical-article-assistant Stars](https://img.shields.io/github/stars/Nzjye1/ye1-clinical-article-assistant?style=social&label=)](https://github.com/Nzjye1/ye1-clinical-article-assistant/stargazers) | 根据已有方案、数据、统计结果、稿件和审稿意见判断当前进度，衔接以下 14 项专业 Skill。<br>[安装全部 15 项](https://github.com/Nzjye1/ye1-clinical-article-assistant#install) · [按需安装](https://github.com/Nzjye1/ye1-clinical-article-assistant#select) · [检查与更新](https://github.com/Nzjye1/ye1-clinical-article-assistant#manage) |
+| [**Ye1 临床文章助手**](https://github.com/Nzjye1/ye1-clinical-article-assistant)<br>[![ye1-clinical-article-assistant Stars](https://img.shields.io/github/stars/Nzjye1/ye1-clinical-article-assistant?style=social&label=)](https://github.com/Nzjye1/ye1-clinical-article-assistant/stargazers) | 根据已有方案、数据、统计结果、稿件和审稿意见判断当前进度，衔接合集内的 14 项专业 Skill。<br>[安装全部 15 项](https://github.com/Nzjye1/ye1-clinical-article-assistant#install) · [按需安装](https://github.com/Nzjye1/ye1-clinical-article-assistant#select) · [检查与更新](https://github.com/Nzjye1/ye1-clinical-article-assistant#manage) |
 
 <a name="prepare"></a>
 
 | 研究准备 | 功能与输出 |
 | :--- | :--- |
+| [**Ye1 病例选题助手**](https://github.com/Nzjye1/ye1-case-research-topics)<br>[![ye1-case-research-topics Stars](https://img.shields.io/github/stars/Nzjye1/ye1-case-research-topics?style=social&label=)](https://github.com/Nzjye1/ye1-case-research-topics/stargazers) | 从一批病例中找出值得研究的问题，判断先做哪一题、哪些适合合写、目前能筹划几篇。<br>[单独安装](https://github.com/Nzjye1/ye1-case-research-topics#install) |
 | [**Ye1 临床研究方案与数据准备**](https://github.com/Nzjye1/ye1-clinical-study-design)<br>[![ye1-clinical-study-design Stars](https://img.shields.io/github/stars/Nzjye1/ye1-clinical-study-design?style=social&label=)](https://github.com/Nzjye1/ye1-clinical-study-design/stargazers) | 比较相近文献与现有数据，确定研究设计、分组和结局，生成方案与收数表（CRF）。 |
 | [**Ye1 医学文献调研**](https://github.com/Nzjye1/ye1-medical-literature-research)<br>[![ye1-medical-literature-research Stars](https://img.shields.io/github/stars/Nzjye1/ye1-medical-literature-research?style=social&label=)](https://github.com/Nzjye1/ye1-medical-literature-research/stargazers) | 检索 PubMed、去重筛选、保存可用全文，维护本地文献库，支持 RIS 导出和增量追踪。 |
 | [**Ye1 医学文献精读与汇报**](https://github.com/Nzjye1/ye1-medical-literature-reading)<br>[![ye1-medical-literature-reading Stars](https://img.shields.io/github/stars/Nzjye1/ye1-medical-literature-reading?style=social&label=)](https://github.com/Nzjye1/ye1-medical-literature-reading/stargazers) | 定位原文、解读图表、比较多篇论文，制作带讲者备注的 PPT 或离线 HTML。 |
